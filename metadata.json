@@ -1,0 +1,6 @@
+{
+  "name": "Personal Expense Tracker and Budget Dashboard",
+  "description": "Banking and Finance analytics workbench featuring Python expense categorisation, Oracle SQL and PL/SQL budget checks (80% warning / >100% breach), reconciliation reports, and interactive monthly spend insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

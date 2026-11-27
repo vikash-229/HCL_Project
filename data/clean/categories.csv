@@ -1,0 +1,8 @@
+category_id,category_name,is_essential
+1,Rent & Utilities,Y
+2,Food & Dining,N
+3,Groceries,Y
+4,Transport,Y
+5,Shopping & Personal,N
+6,Subscriptions & Education,N
+7,Uncategorised,N

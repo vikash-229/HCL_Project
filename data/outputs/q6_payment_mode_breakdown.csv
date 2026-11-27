@@ -1,0 +1,6 @@
+payment_mode,txn_count,gross_spend_inr,net_spend_inr,avg_expense_ticket_inr
+UPI,105,99004.0,98624.0,951.96
+Credit Card,45,30033.0,26694.0,750.83
+Debit Card,26,15457.0,15107.0,618.28
+Cash,15,2461.0,2461.0,164.07
+Unknown,2,1290.0,1290.0,645.0

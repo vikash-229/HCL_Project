@@ -1,0 +1,11 @@
+issue,rule_applied,rows_affected
+Budget reference category check,Verified all monthly_budgets.category_name values exist in categories.csv.,0
+Duplicate txn_id rows,Detected repeated txn_id records via duplicated(keep='first') and moved duplicates to quarantined_expenses.csv.,5
+Inconsistent text casing and spacing,"Collapsed extra whitespace, uppercased merchant_description and txn_type, and mapped payment_mode/raw_category variants to canonical labels.",5
+Missing payment_mode,Imputed blank payment_mode values with 'Unknown' and flagged needs_review=True without dropping rows.,2
+Non-ISO mixed date formats,"Parsed DD/MM/YYYY, DD-Mon-YYYY, and YYYY/MM/DD date strings and standardized them to ISO YYYY-MM-DD.",4
+Missing or invalid calendar dates,"Moved records with blank or impossible dates (e.g., 2026-02-30) to quarantined_expenses.csv for manual review.",3
+"Missing, non-numeric, or zero amount_inr","Coerced amount_inr to numeric and moved blank, 'N/A', or 0.00 rows to quarantined_expenses.csv.",3
+Wrong sign on EXPENSE or REFUND amount,Enforced positive amount_inr for EXPENSE rows and negative amount_inr (-abs) for REFUND rows.,2
+Blank raw_category mapped by keyword rules,Assigned standardized categories to blank raw_category rows using merchant keyword matching.,118
+Unrecognized merchant descriptions,Tagged unmapped merchants as 'Uncategorised' with is_uncategorised=True so totals remain intact.,4

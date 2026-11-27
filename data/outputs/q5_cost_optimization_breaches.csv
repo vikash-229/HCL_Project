@@ -1,0 +1,7 @@
+category_name,is_essential,breach_months,warning_months,avg_monthly_variance_inr
+Rent & Utilities,Y,4,2,1666.83
+Shopping & Personal,N,4,0,952.17
+Subscriptions & Education,N,3,1,927.5
+Groceries,Y,3,1,153.5
+Transport,Y,2,1,-285.33
+Food & Dining,N,1,1,-1187.83

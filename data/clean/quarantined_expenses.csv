@@ -1,0 +1,12 @@
+txn_id,txn_date,merchant_description,payment_mode,txn_type,amount_inr,raw_category,notes,quarantine_reason,needs_review,txn_month,is_month_end_boundary
+TXN0005,2026-01-14,DOMINOS PIZZA #559,Credit Card,EXPENSE,462.00,,DQ issue: exact duplicate row,DUPLICATE_TXN_ID,,,
+TXN0030,2026-01-31,ZOMATO MONTH END TREAT,UPI,EXPENSE,576.00,,DQ issue: exact duplicate row,DUPLICATE_TXN_ID,,,
+TXN0065,2026-03-20,CHAI POINT CAFE #202,UPI,EXPENSE,234.00,Food & Dining,DQ issue: exact duplicate row,DUPLICATE_TXN_ID,,,
+TXN0103,2026-04-08,CAMPUS CANTEEN #250,Cash,EXPENSE,110.00,Food & Dining,DQ issue: exact duplicate row,DUPLICATE_TXN_ID,,,
+TXN0146,2026-05-22,BOOKMYSHOW TICKETS #444,UPI,EXPENSE,708.00,Shopping & Personal,DQ issue: exact duplicate row,DUPLICATE_TXN_ID,,,
+TXN0186,,DMART GROCERY BASKET,Debit Card,EXPENSE,1120.00,Groceries,DQ issue: missing txn_date,INVALID_OR_MISSING_DATE,False,,
+TXN0189,,UBER CAMPUS RIDE,UPI,EXPENSE,210.00,,DQ issue: missing txn_date,INVALID_OR_MISSING_DATE,False,,
+TXN0190,2026-02-30,SWIGGY INVALID DATE TEST,UPI,EXPENSE,410.00,Food & Dining,DQ issue: invalid calendar date 2026-02-30,INVALID_OR_MISSING_DATE,False,,
+TXN0187,2026-04-12,METRO SMART CARD,UPI,EXPENSE,,Transport,DQ issue: missing amount_inr,INVALID_MISSING_OR_ZERO_AMOUNT,False,2026-04,False
+TXN0193,2026-05-19,RAPIDO AMOUNT TEXT,UPI,EXPENSE,N/A,Transport,DQ issue: non-numeric amount,INVALID_MISSING_OR_ZERO_AMOUNT,False,2026-05,False
+TXN0194,2026-06-11,SPOTIFY ZERO CHARGE,Debit Card,EXPENSE,0.00,Subscriptions & Education,DQ issue: zero amount transaction,INVALID_MISSING_OR_ZERO_AMOUNT,False,2026-06,False

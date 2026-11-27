@@ -1,0 +1,37 @@
+budget_id,budget_month,category_name,monthly_budget_inr,warning_threshold_pct,breach_threshold_pct
+BDG001,2026-01,Rent & Utilities,8500.0,80.0,100.0
+BDG002,2026-01,Food & Dining,4500.0,80.0,100.0
+BDG003,2026-01,Groceries,3000.0,80.0,100.0
+BDG004,2026-01,Transport,1800.0,80.0,100.0
+BDG005,2026-01,Shopping & Personal,2500.0,80.0,100.0
+BDG006,2026-01,Subscriptions & Education,1200.0,80.0,100.0
+BDG007,2026-02,Rent & Utilities,8500.0,80.0,100.0
+BDG008,2026-02,Food & Dining,4500.0,80.0,100.0
+BDG009,2026-02,Groceries,3000.0,80.0,100.0
+BDG010,2026-02,Transport,1800.0,80.0,100.0
+BDG011,2026-02,Shopping & Personal,2500.0,80.0,100.0
+BDG012,2026-02,Subscriptions & Education,1200.0,80.0,100.0
+BDG013,2026-03,Rent & Utilities,8500.0,80.0,100.0
+BDG014,2026-03,Food & Dining,4500.0,80.0,100.0
+BDG015,2026-03,Groceries,3000.0,80.0,100.0
+BDG016,2026-03,Transport,1800.0,80.0,100.0
+BDG017,2026-03,Shopping & Personal,2500.0,80.0,100.0
+BDG018,2026-03,Subscriptions & Education,1200.0,80.0,100.0
+BDG019,2026-04,Rent & Utilities,8500.0,80.0,100.0
+BDG020,2026-04,Food & Dining,4500.0,80.0,100.0
+BDG021,2026-04,Groceries,3000.0,80.0,100.0
+BDG022,2026-04,Transport,1800.0,80.0,100.0
+BDG023,2026-04,Shopping & Personal,2500.0,80.0,100.0
+BDG024,2026-04,Subscriptions & Education,1200.0,80.0,100.0
+BDG025,2026-05,Rent & Utilities,8500.0,80.0,100.0
+BDG026,2026-05,Food & Dining,4500.0,80.0,100.0
+BDG027,2026-05,Groceries,3000.0,80.0,100.0
+BDG028,2026-05,Transport,1800.0,80.0,100.0
+BDG029,2026-05,Shopping & Personal,2500.0,80.0,100.0
+BDG030,2026-05,Subscriptions & Education,1200.0,80.0,100.0
+BDG031,2026-06,Rent & Utilities,8500.0,80.0,100.0
+BDG032,2026-06,Food & Dining,4500.0,80.0,100.0
+BDG033,2026-06,Groceries,3000.0,80.0,100.0
+BDG034,2026-06,Transport,1800.0,80.0,100.0
+BDG035,2026-06,Shopping & Personal,2500.0,80.0,100.0
+BDG036,2026-06,Subscriptions & Education,1200.0,80.0,100.0

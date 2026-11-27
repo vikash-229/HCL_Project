@@ -1,0 +1,7 @@
+test_name,status,details,checked_at
+no_duplicate_keys,PASS,"dup_txns=0, dup_budgets=0, dup_categories=0",2026-11-27T13:36:54Z
+no_missing_required_fields,PASS,"missing_exp=0, missing_budgets=0, missing_cats=0",2026-11-27T13:36:54Z
+valid_value_ranges,PASS,All value ranges valid,2026-11-27T13:36:54Z
+python_total_equals_sql_total,PASS,"python_net=144176.00, sql_net=144176.00, month_mismatches=0",2026-11-27T13:36:54Z
+fact_dimension_referential_integrity,PASS,"orphan_dates=0, orphan_cats=0, orphan_modes=0, orphan_budget_cats=0",2026-11-27T13:36:54Z
+row_conservation_no_silent_drops,PASS,"raw=204, clean=193, quarantined=11",2026-11-27T13:36:54Z

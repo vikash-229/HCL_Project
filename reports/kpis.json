@@ -1,0 +1,456 @@
+{
+  "summary_kpis": {
+    "total_transactions": 193,
+    "months_covered": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06"
+    ],
+    "gross_outflow_inr": 148245.0,
+    "total_refunds_inr": 4069.0,
+    "net_spend_inr": 144176.0,
+    "total_budget_cap_inr": 129000.0,
+    "overall_budget_utilization_pct": 111.76,
+    "overall_budget_variance_inr": 15176.0,
+    "avg_monthly_net_spend_inr": 24029.33,
+    "uncategorised_txn_count": 4,
+    "uncategorised_rate_pct": 2.07,
+    "month_end_txn_count": 11,
+    "month_end_spend_inr": 7195.0,
+    "warning_event_count": 6,
+    "breach_event_count": 17
+  },
+  "monthly_trend": [
+    {
+      "txn_month": "2026-01",
+      "txn_count": 32,
+      "gross_outflow_inr": 25973.0,
+      "refunds_inr": 650.0,
+      "net_spend_inr": 25323.0,
+      "budget_cap_inr": 21500.0
+    },
+    {
+      "txn_month": "2026-02",
+      "txn_count": 31,
+      "gross_outflow_inr": 27532.0,
+      "refunds_inr": 650.0,
+      "net_spend_inr": 26882.0,
+      "budget_cap_inr": 21500.0
+    },
+    {
+      "txn_month": "2026-03",
+      "txn_count": 33,
+      "gross_outflow_inr": 24843.0,
+      "refunds_inr": 350.0,
+      "net_spend_inr": 24493.0,
+      "budget_cap_inr": 21500.0
+    },
+    {
+      "txn_month": "2026-04",
+      "txn_count": 32,
+      "gross_outflow_inr": 22027.0,
+      "refunds_inr": 1389.0,
+      "net_spend_inr": 20638.0,
+      "budget_cap_inr": 21500.0
+    },
+    {
+      "txn_month": "2026-05",
+      "txn_count": 33,
+      "gross_outflow_inr": 25313.0,
+      "refunds_inr": 380.0,
+      "net_spend_inr": 24933.0,
+      "budget_cap_inr": 21500.0
+    },
+    {
+      "txn_month": "2026-06",
+      "txn_count": 32,
+      "gross_outflow_inr": 22557.0,
+      "refunds_inr": 650.0,
+      "net_spend_inr": 21907.0,
+      "budget_cap_inr": 21500.0
+    }
+  ],
+  "by_category": [
+    {
+      "category_name": "Rent & Utilities",
+      "txn_count": 25,
+      "net_spend_inr": 61001.0,
+      "budget_cap_inr": 51000.0,
+      "share_pct": 42.31,
+      "utilization_pct": 119.61
+    },
+    {
+      "category_name": "Shopping & Personal",
+      "txn_count": 34,
+      "net_spend_inr": 20713.0,
+      "budget_cap_inr": 15000.0,
+      "share_pct": 14.37,
+      "utilization_pct": 138.09
+    },
+    {
+      "category_name": "Food & Dining",
+      "txn_count": 54,
+      "net_spend_inr": 19873.0,
+      "budget_cap_inr": 27000.0,
+      "share_pct": 13.78,
+      "utilization_pct": 73.6
+    },
+    {
+      "category_name": "Groceries",
+      "txn_count": 27,
+      "net_spend_inr": 18921.0,
+      "budget_cap_inr": 18000.0,
+      "share_pct": 13.12,
+      "utilization_pct": 105.12
+    },
+    {
+      "category_name": "Subscriptions & Education",
+      "txn_count": 26,
+      "net_spend_inr": 12765.0,
+      "budget_cap_inr": 7200.0,
+      "share_pct": 8.85,
+      "utilization_pct": 177.29
+    },
+    {
+      "category_name": "Transport",
+      "txn_count": 23,
+      "net_spend_inr": 9088.0,
+      "budget_cap_inr": 10800.0,
+      "share_pct": 6.3,
+      "utilization_pct": 84.15
+    },
+    {
+      "category_name": "Uncategorised",
+      "txn_count": 4,
+      "net_spend_inr": 1815.0,
+      "budget_cap_inr": 0.0,
+      "share_pct": 1.26,
+      "utilization_pct": 0.0
+    }
+  ],
+  "problem_areas": [
+    {
+      "category_name": "Rent & Utilities",
+      "breach_months": 4,
+      "warning_months": 2,
+      "peak_utilization_pct": 149.18,
+      "total_overspend_inr": 11364.0
+    },
+    {
+      "category_name": "Shopping & Personal",
+      "breach_months": 4,
+      "warning_months": 0,
+      "peak_utilization_pct": 224.8,
+      "total_overspend_inr": 8647.0
+    },
+    {
+      "category_name": "Subscriptions & Education",
+      "breach_months": 3,
+      "warning_months": 1,
+      "peak_utilization_pct": 411.5,
+      "total_overspend_inr": 7244.0
+    },
+    {
+      "category_name": "Groceries",
+      "breach_months": 3,
+      "warning_months": 1,
+      "peak_utilization_pct": 162.03,
+      "total_overspend_inr": 3724.0
+    },
+    {
+      "category_name": "Transport",
+      "breach_months": 2,
+      "warning_months": 1,
+      "peak_utilization_pct": 184.44,
+      "total_overspend_inr": 1851.0
+    },
+    {
+      "category_name": "Food & Dining",
+      "breach_months": 1,
+      "warning_months": 1,
+      "peak_utilization_pct": 139.44,
+      "total_overspend_inr": 1775.0
+    }
+  ],
+  "alert_details": [
+    {
+      "budget_id": "BDG006",
+      "budget_month": "2026-01",
+      "category_name": "Subscriptions & Education",
+      "monthly_budget_inr": 1200.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 3410.0,
+      "utilization_pct": 284.17,
+      "variance_inr": 2210.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG003",
+      "budget_month": "2026-01",
+      "category_name": "Groceries",
+      "monthly_budget_inr": 3000.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 4861.0,
+      "utilization_pct": 162.03,
+      "variance_inr": 1861.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG001",
+      "budget_month": "2026-01",
+      "category_name": "Rent & Utilities",
+      "monthly_budget_inr": 8500.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 10587.0,
+      "utilization_pct": 124.55,
+      "variance_inr": 2087.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG002",
+      "budget_month": "2026-01",
+      "category_name": "Food & Dining",
+      "monthly_budget_inr": 4500.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 4377.0,
+      "utilization_pct": 97.27,
+      "variance_inr": -123.0,
+      "status": "WARNING"
+    },
+    {
+      "budget_id": "BDG004",
+      "budget_month": "2026-01",
+      "category_name": "Transport",
+      "monthly_budget_inr": 1800.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 1600.0,
+      "utilization_pct": 88.89,
+      "variance_inr": -200.0,
+      "status": "WARNING"
+    },
+    {
+      "budget_id": "BDG011",
+      "budget_month": "2026-02",
+      "category_name": "Shopping & Personal",
+      "monthly_budget_inr": 2500.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 5620.0,
+      "utilization_pct": 224.8,
+      "variance_inr": 3120.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG008",
+      "budget_month": "2026-02",
+      "category_name": "Food & Dining",
+      "monthly_budget_inr": 4500.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 6275.0,
+      "utilization_pct": 139.44,
+      "variance_inr": 1775.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG007",
+      "budget_month": "2026-02",
+      "category_name": "Rent & Utilities",
+      "monthly_budget_inr": 8500.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 10621.0,
+      "utilization_pct": 124.95,
+      "variance_inr": 2121.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG009",
+      "budget_month": "2026-02",
+      "category_name": "Groceries",
+      "monthly_budget_inr": 3000.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 3085.0,
+      "utilization_pct": 102.83,
+      "variance_inr": 85.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG012",
+      "budget_month": "2026-02",
+      "category_name": "Subscriptions & Education",
+      "monthly_budget_inr": 1200.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 1120.0,
+      "utilization_pct": 93.33,
+      "variance_inr": -80.0,
+      "status": "WARNING"
+    },
+    {
+      "budget_id": "BDG018",
+      "budget_month": "2026-03",
+      "category_name": "Subscriptions & Education",
+      "monthly_budget_inr": 1200.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 4938.0,
+      "utilization_pct": 411.5,
+      "variance_inr": 3738.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG013",
+      "budget_month": "2026-03",
+      "category_name": "Rent & Utilities",
+      "monthly_budget_inr": 8500.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 11476.0,
+      "utilization_pct": 135.01,
+      "variance_inr": 2976.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG023",
+      "budget_month": "2026-04",
+      "category_name": "Shopping & Personal",
+      "monthly_budget_inr": 2500.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 5255.0,
+      "utilization_pct": 210.2,
+      "variance_inr": 2755.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG024",
+      "budget_month": "2026-04",
+      "category_name": "Subscriptions & Education",
+      "monthly_budget_inr": 1200.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 2496.0,
+      "utilization_pct": 208.0,
+      "variance_inr": 1296.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG022",
+      "budget_month": "2026-04",
+      "category_name": "Transport",
+      "monthly_budget_inr": 1800.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 2131.0,
+      "utilization_pct": 118.39,
+      "variance_inr": 331.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG019",
+      "budget_month": "2026-04",
+      "category_name": "Rent & Utilities",
+      "monthly_budget_inr": 8500.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 7500.0,
+      "utilization_pct": 88.24,
+      "variance_inr": -1000.0,
+      "status": "WARNING"
+    },
+    {
+      "budget_id": "BDG029",
+      "budget_month": "2026-05",
+      "category_name": "Shopping & Personal",
+      "monthly_budget_inr": 2500.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 4657.0,
+      "utilization_pct": 186.28,
+      "variance_inr": 2157.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG025",
+      "budget_month": "2026-05",
+      "category_name": "Rent & Utilities",
+      "monthly_budget_inr": 8500.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 12680.0,
+      "utilization_pct": 149.18,
+      "variance_inr": 4180.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG027",
+      "budget_month": "2026-05",
+      "category_name": "Groceries",
+      "monthly_budget_inr": 3000.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 2403.0,
+      "utilization_pct": 80.1,
+      "variance_inr": -597.0,
+      "status": "WARNING"
+    },
+    {
+      "budget_id": "BDG034",
+      "budget_month": "2026-06",
+      "category_name": "Transport",
+      "monthly_budget_inr": 1800.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 3320.0,
+      "utilization_pct": 184.44,
+      "variance_inr": 1520.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG033",
+      "budget_month": "2026-06",
+      "category_name": "Groceries",
+      "monthly_budget_inr": 3000.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 4778.0,
+      "utilization_pct": 159.27,
+      "variance_inr": 1778.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG035",
+      "budget_month": "2026-06",
+      "category_name": "Shopping & Personal",
+      "monthly_budget_inr": 2500.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 3115.0,
+      "utilization_pct": 124.6,
+      "variance_inr": 615.0,
+      "status": "BREACH"
+    },
+    {
+      "budget_id": "BDG031",
+      "budget_month": "2026-06",
+      "category_name": "Rent & Utilities",
+      "monthly_budget_inr": 8500.0,
+      "warning_threshold_pct": 80.0,
+      "breach_threshold_pct": 100.0,
+      "net_spend_inr": 8137.0,
+      "utilization_pct": 95.73,
+      "variance_inr": -363.0,
+      "status": "WARNING"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+month,category,monthly_budget_inr,warning_threshold_pct,breach_threshold_pct
+2026-01,Rent & Utilities,8500,80,100
+2026-01,Food & Dining,4500,80,100
+2026-01,Groceries,3000,80,100
+2026-01,Transport,1800,80,100
+2026-01,Shopping & Personal,2500,80,100
+2026-01,Subscriptions & Education,1200,80,100
+2026-02,Rent & Utilities,8500,80,100
+2026-02,Food & Dining,4500,80,100
+2026-02,Groceries,3000,80,100
+2026-02,Transport,1800,80,100
+2026-02,Shopping & Personal,2500,80,100
+2026-02,Subscriptions & Education,1200,80,100
+2026-03,Rent & Utilities,8500,80,100
+2026-03,Food & Dining,4500,80,100
+2026-03,Groceries,3000,80,100
+2026-03,Transport,1800,80,100
+2026-03,Shopping & Personal,2500,80,100
+2026-03,Subscriptions & Education,1200,80,100
+2026-04,Rent & Utilities,8500,80,100
+2026-04,Food & Dining,4500,80,100
+2026-04,Groceries,3000,80,100
+2026-04,Transport,1800,80,100
+2026-04,Shopping & Personal,2500,80,100
+2026-04,Subscriptions & Education,1200,80,100
+2026-05,Rent & Utilities,8500,80,100
+2026-05,Food & Dining,4500,80,100
+2026-05,Groceries,3000,80,100
+2026-05,Transport,1800,80,100
+2026-05,Shopping & Personal,2500,80,100
+2026-05,Subscriptions & Education,1200,80,100
+2026-06,Rent & Utilities,8500,80,100
+2026-06,Food & Dining,4500,80,100
+2026-06,Groceries,3000,80,100
+2026-06,Transport,1800,80,100
+2026-06,Shopping & Personal,2500,80,100
+2026-06,Subscriptions & Education,1200,80,100

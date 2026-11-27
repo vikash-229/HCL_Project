@@ -1,0 +1,194 @@
+txn_id,txn_date,txn_month,merchant_description,payment_mode,txn_type,amount_inr,category_name,is_uncategorised,is_month_end_boundary,needs_review,notes
+TXN0011,2026-01-02,2026-01,SPOTIFY STUDENT PLAN #891,Debit Card,EXPENSE,59.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0001,2026-01-03,2026-01,PG HOSTEL RENT 2026-01,UPI,EXPENSE,7500.0,Rent & Utilities,False,False,False,Monthly accommodation rent
+TXN0003,2026-01-03,2026-01,ORACLE STUDY GUIDE #532,Debit Card,EXPENSE,692.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0024,2026-01-03,2026-01,IRCTC RAIL TICKET #490,Debit Card,EXPENSE,714.0,Transport,False,False,False,Regular expense
+TXN0020,2026-01-05,2026-01,NOTION PLUS STUDENT #242,Credit Card,EXPENSE,283.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0023,2026-01-05,2026-01,BESCOM ELECTRICITY BILL #263,UPI,EXPENSE,1392.0,Rent & Utilities,False,False,False,Regular expense
+TXN0013,2026-01-06,2026-01,COURSERA DATA COURSE #463,Credit Card,EXPENSE,688.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0007,2026-01-07,2026-01,ZEPTO INSTANT GROCERY #204,UPI,EXPENSE,564.0,Groceries,False,False,False,Regular expense
+TXN0018,2026-01-07,2026-01,DMART SUPERMARKET #680,Debit Card,EXPENSE,1585.0,Groceries,False,False,False,Regular expense
+TXN0002,2026-01-08,2026-01,CAMPUS CANTEEN #242,Cash,EXPENSE,117.0,Food & Dining,False,False,False,Regular expense
+TXN0004,2026-01-08,2026-01,ZOMATO DINING #716,UPI,EXPENSE,737.0,Food & Dining,False,False,False,Regular expense
+TXN0016,2026-01-08,2026-01,ORACLE STUDY GUIDE #432,Debit Card,EXPENSE,740.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0017,2026-01-08,2026-01,BESCOM ELECTRICITY BILL #924,UPI,EXPENSE,782.0,Rent & Utilities,False,False,False,Regular expense
+TXN0021,2026-01-09,2026-01,BOOKMYSHOW TICKETS #697,UPI,EXPENSE,758.0,Shopping & Personal,False,False,False,Regular expense
+TXN0025,2026-01-09,2026-01,IRCTC RAIL TICKET #981,Debit Card,EXPENSE,886.0,Transport,False,False,False,Regular expense
+TXN0005,2026-01-14,2026-01,DOMINOS PIZZA #559,Credit Card,EXPENSE,462.0,Food & Dining,False,False,False,Regular expense
+TXN0027,2026-01-14,2026-01,CAMPUS CANTEEN #564,Cash,EXPENSE,100.0,Food & Dining,False,False,False,Regular expense
+TXN0015,2026-01-15,2026-01,ZOMATO DINING #376,UPI,EXPENSE,608.0,Food & Dining,False,False,False,Regular expense
+TXN0022,2026-01-17,2026-01,ZOMATO DINING #193,UPI,EXPENSE,725.0,Food & Dining,False,False,False,Regular expense
+TXN0028,2026-01-17,2026-01,COURSERA DATA COURSE #282,Credit Card,EXPENSE,889.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0009,2026-01-18,2026-01,CHAI POINT CAFE #487,UPI,EXPENSE,121.0,Food & Dining,False,False,False,Regular expense
+TXN0014,2026-01-20,2026-01,DMART SUPERMARKET #275,Debit Card,EXPENSE,1300.0,Groceries,False,False,False,Regular expense
+TXN0029,2026-01-20,2026-01,AMAZON ORDER REFUND,Credit Card,REFUND,-650.0,Shopping & Personal,False,False,False,Test case: refund entry
+TXN0019,2026-01-21,2026-01,ZEPTO INSTANT GROCERY #505,UPI,EXPENSE,731.0,Groceries,False,False,False,Regular expense
+TXN0026,2026-01-22,2026-01,SPOTIFY STUDENT PLAN #887,Debit Card,EXPENSE,59.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0006,2026-01-25,2026-01,BESCOM ELECTRICITY BILL #814,UPI,EXPENSE,913.0,Rent & Utilities,False,False,False,Regular expense
+TXN0008,2026-01-28,2026-01,CAMPUS CANTEEN #718,Cash,EXPENSE,148.0,Food & Dining,False,False,False,Regular expense
+TXN0012,2026-01-28,2026-01,ZOMATO DINING #489,UPI,EXPENSE,323.0,Food & Dining,False,False,False,Regular expense
+TXN0010,2026-01-29,2026-01,SWIGGY INSTAMART FRESH #470,UPI,EXPENSE,681.0,Groceries,False,False,False,Regular expense
+TXN0030,2026-01-31,2026-01,ZOMATO MONTH END TREAT,UPI,EXPENSE,576.0,Food & Dining,False,True,False,Test case: month-end boundary date
+TXN0181,2026-01-31,2026-01,LOCAL VENDOR QR 9821,UPI,EXPENSE,380.0,Uncategorised,True,True,False,Test case: uncategorised merchant
+TXN0195,2026-01-31,2026-01,SWIGGY LATE NIGHT CAFE,UPI,EXPENSE,460.0,Food & Dining,False,True,False,DQ issue: DD/MM/YYYY date and inconsistent casing/spaces
+TXN0032,2026-02-01,2026-02,BOOKMYSHOW TICKETS #600,UPI,EXPENSE,651.0,Shopping & Personal,False,False,False,Regular expense
+TXN0031,2026-02-02,2026-02,PG HOSTEL RENT 2026-02,UPI,EXPENSE,7500.0,Rent & Utilities,False,False,False,Monthly accommodation rent
+TXN0052,2026-02-02,2026-02,AIRTEL FIBER WIFI #488,UPI,EXPENSE,734.0,Rent & Utilities,False,False,False,Regular expense
+TXN0055,2026-02-02,2026-02,ZEPTO INSTANT GROCERY #162,UPI,EXPENSE,775.0,Groceries,False,False,False,Regular expense
+TXN0057,2026-02-02,2026-02,MYNTRA APPAREL #182,Credit Card,EXPENSE,1639.0,Shopping & Personal,False,False,False,Regular expense
+TXN0058,2026-02-03,2026-02,DOMINOS PIZZA #982,Credit Card,EXPENSE,695.0,Food & Dining,False,False,False,Regular expense
+TXN0039,2026-02-04,2026-02,NYKAA PERSONAL CARE #330,UPI,EXPENSE,533.0,Shopping & Personal,False,False,False,Regular expense
+TXN0048,2026-02-06,2026-02,CHAI POINT CAFE #573,UPI,EXPENSE,161.0,Food & Dining,False,False,False,Regular expense
+TXN0051,2026-02-06,2026-02,BESCOM ELECTRICITY BILL #597,UPI,EXPENSE,1166.0,Rent & Utilities,False,False,False,Regular expense
+TXN0033,2026-02-08,2026-02,BLINKIT DAILY NEEDS #346,UPI,EXPENSE,249.0,Groceries,False,False,False,Regular expense
+TXN0041,2026-02-08,2026-02,SWIGGY FOOD ORDER #132,UPI,EXPENSE,214.0,Food & Dining,False,False,False,Regular expense
+TXN0042,2026-02-08,2026-02,DOMINOS PIZZA #785,Credit Card,EXPENSE,492.0,Food & Dining,False,False,False,Regular expense
+TXN0047,2026-02-08,2026-02,DMART SUPERMARKET #294,Debit Card,EXPENSE,846.0,Groceries,False,False,False,Regular expense
+TXN0036,2026-02-09,2026-02,MYNTRA APPAREL #993,Credit Card,EXPENSE,1679.0,Shopping & Personal,False,False,False,Regular expense
+TXN0045,2026-02-12,2026-02,NOTION PLUS STUDENT #520,Credit Card,EXPENSE,304.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0185,2026-02-14,2026-02,ZOMATO VALENTINE DINNER,Unknown,EXPENSE,950.0,Food & Dining,False,False,True,DQ issue: missing payment_mode
+TXN0040,2026-02-18,2026-02,DOMINOS PIZZA #702,Credit Card,EXPENSE,467.0,Food & Dining,False,False,False,Regular expense
+TXN0059,2026-02-18,2026-02,AMAZON ORDER REFUND,Credit Card,REFUND,-650.0,Shopping & Personal,False,False,False,Test case: refund entry
+TXN0056,2026-02-19,2026-02,SWIGGY FOOD ORDER #614,UPI,EXPENSE,424.0,Food & Dining,False,False,False,Regular expense
+TXN0038,2026-02-22,2026-02,BIGBASKET STAPLES #482,UPI,EXPENSE,1215.0,Groceries,False,False,False,Regular expense
+TXN0046,2026-02-22,2026-02,SPOTIFY STUDENT PLAN #162,Debit Card,EXPENSE,59.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0054,2026-02-22,2026-02,ORACLE STUDY GUIDE #598,Debit Card,EXPENSE,757.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0034,2026-02-24,2026-02,SWIGGY FOOD ORDER #935,UPI,EXPENSE,428.0,Food & Dining,False,False,False,Regular expense
+TXN0043,2026-02-24,2026-02,MYNTRA APPAREL #690,Credit Card,EXPENSE,1768.0,Shopping & Personal,False,False,False,Regular expense
+TXN0035,2026-02-25,2026-02,AIRTEL PREPAID RECHARGE #231,UPI,EXPENSE,363.0,Rent & Utilities,False,False,False,Regular expense
+TXN0037,2026-02-25,2026-02,DOMINOS PIZZA #806,Credit Card,EXPENSE,723.0,Food & Dining,False,False,False,Regular expense
+TXN0044,2026-02-26,2026-02,AIRTEL FIBER WIFI #294,UPI,EXPENSE,858.0,Rent & Utilities,False,False,False,Regular expense
+TXN0049,2026-02-26,2026-02,CHAI POINT CAFE #976,UPI,EXPENSE,310.0,Food & Dining,False,False,False,Regular expense
+TXN0053,2026-02-26,2026-02,RAPIDO BIKE TAXI #392,UPI,EXPENSE,161.0,Transport,False,False,False,Regular expense
+TXN0050,2026-02-27,2026-02,DOMINOS PIZZA #195,Credit Card,EXPENSE,357.0,Food & Dining,False,False,False,Regular expense
+TXN0060,2026-02-28,2026-02,ZOMATO MONTH END TREAT,UPI,EXPENSE,1054.0,Food & Dining,False,True,False,Test case: month-end boundary date
+TXN0061,2026-03-01,2026-03,PG HOSTEL RENT 2026-03,UPI,EXPENSE,7500.0,Rent & Utilities,False,False,False,Monthly accommodation rent
+TXN0086,2026-03-01,2026-03,ZOMATO DINING #508,UPI,EXPENSE,417.0,Food & Dining,False,False,False,Regular expense
+TXN0078,2026-03-02,2026-03,UBER AUTO RIDE #473,UPI,EXPENSE,242.0,Transport,False,False,False,Regular expense
+TXN0073,2026-03-03,2026-03,BESCOM ELECTRICITY BILL #533,UPI,EXPENSE,1399.0,Rent & Utilities,False,False,False,Regular expense
+TXN0070,2026-03-04,2026-03,CAMPUS CANTEEN #860,Cash,EXPENSE,87.0,Food & Dining,False,False,False,Regular expense
+TXN0076,2026-03-04,2026-03,AMAZON INDIA ORDER #807,Credit Card,EXPENSE,553.0,Shopping & Personal,False,False,False,Regular expense
+TXN0063,2026-03-08,2026-03,CAMPUS CANTEEN #505,Cash,EXPENSE,127.0,Food & Dining,False,False,False,Regular expense
+TXN0066,2026-03-09,2026-03,DOMINOS PIZZA #457,Credit Card,EXPENSE,417.0,Food & Dining,False,False,False,Regular expense
+TXN0067,2026-03-10,2026-03,CAMPUS CANTEEN #548,Cash,EXPENSE,100.0,Food & Dining,False,False,False,Regular expense
+TXN0069,2026-03-10,2026-03,ORACLE STUDY GUIDE #779,Debit Card,EXPENSE,867.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0074,2026-03-11,2026-03,SWIGGY FOOD ORDER #233,UPI,EXPENSE,574.0,Food & Dining,False,False,False,Regular expense
+TXN0088,2026-03-11,2026-03,IRCTC RAIL TICKET #218,Debit Card,EXPENSE,348.0,Transport,False,False,False,Regular expense
+TXN0080,2026-03-12,2026-03,SPOTIFY STUDENT PLAN #735,Debit Card,EXPENSE,59.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0085,2026-03-12,2026-03,CHAI POINT CAFE #940,UPI,EXPENSE,168.0,Food & Dining,False,False,False,Regular expense
+TXN0084,2026-03-13,2026-03,SPOTIFY STUDENT PLAN #979,Debit Card,EXPENSE,59.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0064,2026-03-15,2026-03,COURSERA DATA COURSE #869,Credit Card,EXPENSE,660.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0196,2026-03-15,2026-03,DMART MONTHLY MART,Debit Card,EXPENSE,1280.0,Groceries,False,False,False,DQ issue: DD-Mon-YYYY date and variant payment_mode
+TXN0089,2026-03-16,2026-03,IRCTC TICKET REFUND,Debit Card,REFUND,-350.0,Transport,False,False,False,Test case: refund entry
+TXN0072,2026-03-17,2026-03,COURSERA DATA COURSE #357,Credit Card,EXPENSE,749.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0191,2026-03-18,2026-03,AMAZON NEGATIVE EXPENSE TYPO,Credit Card,EXPENSE,250.0,Shopping & Personal,False,False,False,DQ issue: negative amount on EXPENSE
+TXN0062,2026-03-19,2026-03,ORACLE STUDY GUIDE #423,Debit Card,EXPENSE,657.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0065,2026-03-20,2026-03,CHAI POINT CAFE #202,UPI,EXPENSE,234.0,Food & Dining,False,False,False,Regular expense
+TXN0068,2026-03-20,2026-03,COURSERA DATA COURSE #769,Credit Card,EXPENSE,912.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0071,2026-03-20,2026-03,BLINKIT DAILY NEEDS #834,UPI,EXPENSE,405.0,Groceries,False,False,False,Regular expense
+TXN0075,2026-03-24,2026-03,ZEPTO INSTANT GROCERY #664,UPI,EXPENSE,672.0,Groceries,False,False,False,Regular expense
+TXN0087,2026-03-25,2026-03,BESCOM ELECTRICITY BILL #459,UPI,EXPENSE,1035.0,Rent & Utilities,False,False,False,Regular expense
+TXN0081,2026-03-26,2026-03,ZOMATO DINING #522,UPI,EXPENSE,401.0,Food & Dining,False,False,False,Regular expense
+TXN0082,2026-03-26,2026-03,COURSERA DATA COURSE #521,Credit Card,EXPENSE,975.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0083,2026-03-26,2026-03,AIRTEL PREPAID RECHARGE #373,UPI,EXPENSE,426.0,Rent & Utilities,False,False,False,Regular expense
+TXN0077,2026-03-27,2026-03,AMAZON INDIA ORDER #696,Credit Card,EXPENSE,1155.0,Shopping & Personal,False,False,False,Regular expense
+TXN0079,2026-03-29,2026-03,BESCOM ELECTRICITY BILL #315,UPI,EXPENSE,1116.0,Rent & Utilities,False,False,False,Regular expense
+TXN0090,2026-03-31,2026-03,OLA CAB MONTH END,UPI,EXPENSE,459.0,Transport,False,True,False,Test case: month-end boundary date
+TXN0182,2026-03-31,2026-03,POS TERMINAL 4410,Debit Card,EXPENSE,540.0,Uncategorised,True,True,False,Test case: uncategorised merchant
+TXN0091,2026-04-01,2026-04,PG HOSTEL RENT 2026-04,UPI,EXPENSE,7500.0,Rent & Utilities,False,False,False,Monthly accommodation rent
+TXN0108,2026-04-02,2026-04,NYKAA PERSONAL CARE #355,UPI,EXPENSE,850.0,Shopping & Personal,False,False,False,Regular expense
+TXN0106,2026-04-05,2026-04,UBER AUTO RIDE #868,UPI,EXPENSE,87.0,Transport,False,False,False,Regular expense
+TXN0109,2026-04-05,2026-04,CHAI POINT CAFE #575,UPI,EXPENSE,295.0,Food & Dining,False,False,False,Regular expense
+TXN0105,2026-04-07,2026-04,IRCTC RAIL TICKET #813,Debit Card,EXPENSE,1055.0,Transport,False,False,False,Regular expense
+TXN0103,2026-04-08,2026-04,CAMPUS CANTEEN #250,Cash,EXPENSE,110.0,Food & Dining,False,False,False,Regular expense
+TXN0107,2026-04-08,2026-04,CHAI POINT CAFE #923,UPI,EXPENSE,135.0,Food & Dining,False,False,False,Regular expense
+TXN0093,2026-04-09,2026-04,MYNTRA APPAREL #825,Credit Card,EXPENSE,689.0,Shopping & Personal,False,False,False,Regular expense
+TXN0197,2026-04-09,2026-04,AMAZON PRIME BOOK,Credit Card,EXPENSE,699.0,Shopping & Personal,False,False,False,DQ issue: slash date and underscore payment_mode
+TXN0099,2026-04-10,2026-04,CAMPUS CANTEEN #540,Cash,EXPENSE,113.0,Food & Dining,False,False,False,Regular expense
+TXN0102,2026-04-11,2026-04,BOOKMYSHOW TICKETS #938,UPI,EXPENSE,415.0,Shopping & Personal,False,False,False,Regular expense
+TXN0110,2026-04-11,2026-04,BOOKMYSHOW TICKETS #727,UPI,EXPENSE,773.0,Shopping & Personal,False,False,False,Regular expense
+TXN0115,2026-04-11,2026-04,BLINKIT DAILY NEEDS #241,UPI,EXPENSE,272.0,Groceries,False,False,False,Regular expense
+TXN0092,2026-04-14,2026-04,BLINKIT DAILY NEEDS #218,UPI,EXPENSE,713.0,Groceries,False,False,False,Regular expense
+TXN0100,2026-04-15,2026-04,FLIPKART ELECTRONICS #552,Credit Card,EXPENSE,1403.0,Shopping & Personal,False,False,False,Regular expense
+TXN0112,2026-04-15,2026-04,NOTION PLUS STUDENT #869,Credit Card,EXPENSE,283.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0114,2026-04-15,2026-04,CAMPUS CANTEEN #830,Cash,EXPENSE,79.0,Food & Dining,False,False,False,Regular expense
+TXN0117,2026-04-15,2026-04,SWIGGY INSTAMART FRESH #163,UPI,EXPENSE,452.0,Groceries,False,False,False,Regular expense
+TXN0096,2026-04-17,2026-04,COURSERA DATA COURSE #782,Credit Card,EXPENSE,657.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0097,2026-04-18,2026-04,RAPIDO BIKE TAXI #296,UPI,EXPENSE,77.0,Transport,False,False,False,Regular expense
+TXN0095,2026-04-20,2026-04,COURSERA DATA COURSE #779,Credit Card,EXPENSE,659.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0098,2026-04-20,2026-04,UBER AUTO RIDE #515,UPI,EXPENSE,239.0,Transport,False,False,False,Regular expense
+TXN0104,2026-04-20,2026-04,CHAI POINT CAFE #886,UPI,EXPENSE,307.0,Food & Dining,False,False,False,Regular expense
+TXN0094,2026-04-22,2026-04,BOOKMYSHOW TICKETS #472,UPI,EXPENSE,521.0,Shopping & Personal,False,False,False,Regular expense
+TXN0192,2026-04-22,2026-04,FLIPKART POSITIVE REFUND,Credit Card,REFUND,-499.0,Shopping & Personal,False,False,False,DQ issue: positive sign on REFUND
+TXN0116,2026-04-23,2026-04,UBER AUTO RIDE #165,UPI,EXPENSE,194.0,Transport,False,False,False,Regular expense
+TXN0113,2026-04-25,2026-04,COURSERA DATA COURSE #633,Credit Card,EXPENSE,897.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0101,2026-04-26,2026-04,NYKAA PERSONAL CARE #774,UPI,EXPENSE,453.0,Shopping & Personal,False,False,False,Regular expense
+TXN0119,2026-04-26,2026-04,MYNTRA RETURN REFUND,Credit Card,REFUND,-890.0,Shopping & Personal,False,False,False,Test case: refund entry
+TXN0111,2026-04-27,2026-04,NYKAA PERSONAL CARE #556,UPI,EXPENSE,841.0,Shopping & Personal,False,False,False,Regular expense
+TXN0118,2026-04-29,2026-04,OLA CAB TRIP #812,UPI,EXPENSE,479.0,Transport,False,False,False,Regular expense
+TXN0120,2026-04-30,2026-04,ZOMATO MONTH END TREAT,UPI,EXPENSE,780.0,Food & Dining,False,True,False,Test case: month-end boundary date
+TXN0121,2026-05-02,2026-05,PG HOSTEL RENT 2026-05,UPI,EXPENSE,7500.0,Rent & Utilities,False,False,False,Monthly accommodation rent
+TXN0126,2026-05-03,2026-05,SPOTIFY STUDENT PLAN #238,Debit Card,EXPENSE,59.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0141,2026-05-04,2026-05,AIRTEL FIBER WIFI #470,UPI,EXPENSE,871.0,Rent & Utilities,False,False,False,Regular expense
+TXN0132,2026-05-05,2026-05,DOMINOS PIZZA #229,Credit Card,EXPENSE,472.0,Food & Dining,False,False,False,Regular expense
+TXN0147,2026-05-06,2026-05,AIRTEL FIBER WIFI #317,UPI,EXPENSE,899.0,Rent & Utilities,False,False,False,Regular expense
+TXN0133,2026-05-07,2026-05,DOMINOS PIZZA #816,Credit Card,EXPENSE,588.0,Food & Dining,False,False,False,Regular expense
+TXN0123,2026-05-08,2026-05,CHAI POINT CAFE #546,UPI,EXPENSE,159.0,Food & Dining,False,False,False,Regular expense
+TXN0137,2026-05-08,2026-05,AIRTEL PREPAID RECHARGE #813,UPI,EXPENSE,351.0,Rent & Utilities,False,False,False,Regular expense
+TXN0188,2026-05-08,2026-05,BLINKIT SNACKS,Unknown,EXPENSE,340.0,Groceries,False,False,True,DQ issue: missing payment_mode
+TXN0127,2026-05-09,2026-05,SWIGGY FOOD ORDER #435,UPI,EXPENSE,374.0,Food & Dining,False,False,False,Regular expense
+TXN0129,2026-05-09,2026-05,AIRTEL FIBER WIFI #581,UPI,EXPENSE,691.0,Rent & Utilities,False,False,False,Regular expense
+TXN0144,2026-05-09,2026-05,IRCTC RAIL TICKET #972,Debit Card,EXPENSE,650.0,Transport,False,False,False,Regular expense
+TXN0148,2026-05-09,2026-05,BLINKIT DAILY NEEDS #669,UPI,EXPENSE,472.0,Groceries,False,False,False,Regular expense
+TXN0130,2026-05-12,2026-05,AMAZON INDIA ORDER #765,Credit Card,EXPENSE,858.0,Shopping & Personal,False,False,False,Regular expense
+TXN0139,2026-05-12,2026-05,AMAZON INDIA ORDER #538,Credit Card,EXPENSE,1490.0,Shopping & Personal,False,False,False,Regular expense
+TXN0149,2026-05-13,2026-05,SWIGGY CANCELLED ORDER REFUND,UPI,REFUND,-380.0,Food & Dining,False,False,False,Test case: refund entry
+TXN0122,2026-05-18,2026-05,AIRTEL FIBER WIFI #919,UPI,EXPENSE,929.0,Rent & Utilities,False,False,False,Regular expense
+TXN0135,2026-05-19,2026-05,DMART SUPERMARKET #419,Debit Card,EXPENSE,676.0,Groceries,False,False,False,Regular expense
+TXN0125,2026-05-20,2026-05,UBER AUTO RIDE #503,UPI,EXPENSE,98.0,Transport,False,False,False,Regular expense
+TXN0134,2026-05-20,2026-05,ZEPTO INSTANT GROCERY #896,UPI,EXPENSE,337.0,Groceries,False,False,False,Regular expense
+TXN0138,2026-05-20,2026-05,AIRTEL PREPAID RECHARGE #223,UPI,EXPENSE,711.0,Rent & Utilities,False,False,False,Regular expense
+TXN0143,2026-05-20,2026-05,FLIPKART ELECTRONICS #893,Credit Card,EXPENSE,1601.0,Shopping & Personal,False,False,False,Regular expense
+TXN0140,2026-05-21,2026-05,DOMINOS PIZZA #112,Credit Card,EXPENSE,524.0,Food & Dining,False,False,False,Regular expense
+TXN0124,2026-05-22,2026-05,RAPIDO BIKE TAXI #841,UPI,EXPENSE,148.0,Transport,False,False,False,Regular expense
+TXN0146,2026-05-22,2026-05,BOOKMYSHOW TICKETS #444,UPI,EXPENSE,708.0,Shopping & Personal,False,False,False,Regular expense
+TXN0136,2026-05-23,2026-05,OLA CAB TRIP #177,UPI,EXPENSE,281.0,Transport,False,False,False,Regular expense
+TXN0142,2026-05-23,2026-05,AIRTEL FIBER WIFI #545,UPI,EXPENSE,728.0,Rent & Utilities,False,False,False,Regular expense
+TXN0198,2026-05-24,2026-05,ZOMATO BIRYANI HOUSE,UPI,EXPENSE,530.0,Food & Dining,False,False,False,DQ issue: extra whitespace and mixed case
+TXN0128,2026-05-25,2026-05,BLINKIT DAILY NEEDS #384,UPI,EXPENSE,578.0,Groceries,False,False,False,Regular expense
+TXN0131,2026-05-25,2026-05,SPOTIFY STUDENT PLAN #353,Debit Card,EXPENSE,59.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0145,2026-05-29,2026-05,CAMPUS CANTEEN #349,Cash,EXPENSE,175.0,Food & Dining,False,False,False,Regular expense
+TXN0150,2026-05-31,2026-05,ZOMATO MONTH END TREAT,UPI,EXPENSE,836.0,Food & Dining,False,True,False,Test case: month-end boundary date
+TXN0183,2026-05-31,2026-05,UPI-UNKNOWN-7731,UPI,EXPENSE,620.0,Uncategorised,True,True,False,Test case: uncategorised merchant
+TXN0151,2026-06-02,2026-06,PG HOSTEL RENT 2026-06,UPI,EXPENSE,7500.0,Rent & Utilities,False,False,False,Monthly accommodation rent
+TXN0161,2026-06-02,2026-06,CAMPUS CANTEEN #666,Cash,EXPENSE,73.0,Food & Dining,False,False,False,Regular expense
+TXN0173,2026-06-03,2026-06,BIGBASKET STAPLES #339,UPI,EXPENSE,1253.0,Groceries,False,False,False,Regular expense
+TXN0176,2026-06-03,2026-06,ZEPTO INSTANT GROCERY #269,UPI,EXPENSE,281.0,Groceries,False,False,False,Regular expense
+TXN0162,2026-06-04,2026-06,CHAI POINT CAFE #112,UPI,EXPENSE,313.0,Food & Dining,False,False,False,Regular expense
+TXN0164,2026-06-04,2026-06,BIGBASKET STAPLES #510,UPI,EXPENSE,616.0,Groceries,False,False,False,Regular expense
+TXN0165,2026-06-05,2026-06,AMAZON INDIA ORDER #930,Credit Card,EXPENSE,704.0,Shopping & Personal,False,False,False,Regular expense
+TXN0160,2026-06-06,2026-06,CAMPUS CANTEEN #114,Cash,EXPENSE,137.0,Food & Dining,False,False,False,Regular expense
+TXN0171,2026-06-06,2026-06,AMAZON INDIA ORDER #518,Credit Card,EXPENSE,404.0,Shopping & Personal,False,False,False,Regular expense
+TXN0156,2026-06-08,2026-06,BLINKIT DAILY NEEDS #838,UPI,EXPENSE,313.0,Groceries,False,False,False,Regular expense
+TXN0166,2026-06-08,2026-06,DMART SUPERMARKET #671,Debit Card,EXPENSE,771.0,Groceries,False,False,False,Regular expense
+TXN0158,2026-06-09,2026-06,NOTION PLUS STUDENT #703,Credit Card,EXPENSE,342.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0178,2026-06-09,2026-06,BIGBASKET STAPLES #652,UPI,EXPENSE,1062.0,Groceries,False,False,False,Regular expense
+TXN0153,2026-06-10,2026-06,SWIGGY FOOD ORDER #514,UPI,EXPENSE,293.0,Food & Dining,False,False,False,Regular expense
+TXN0159,2026-06-10,2026-06,BOOKMYSHOW TICKETS #952,UPI,EXPENSE,422.0,Shopping & Personal,False,False,False,Regular expense
+TXN0168,2026-06-10,2026-06,OLA CAB TRIP #539,UPI,EXPENSE,481.0,Transport,False,False,False,Regular expense
+TXN0172,2026-06-10,2026-06,NYKAA PERSONAL CARE #337,UPI,EXPENSE,313.0,Shopping & Personal,False,False,False,Regular expense
+TXN0177,2026-06-10,2026-06,BOOKMYSHOW TICKETS #227,UPI,EXPENSE,769.0,Shopping & Personal,False,False,False,Regular expense
+TXN0155,2026-06-11,2026-06,IRCTC RAIL TICKET #819,Debit Card,EXPENSE,680.0,Transport,False,False,False,Regular expense
+TXN0154,2026-06-12,2026-06,SWIGGY INSTAMART FRESH #666,UPI,EXPENSE,482.0,Groceries,False,False,False,Regular expense
+TXN0179,2026-06-12,2026-06,AMAZON ORDER REFUND,Credit Card,REFUND,-650.0,Shopping & Personal,False,False,False,Test case: refund entry
+TXN0163,2026-06-15,2026-06,OLA CAB TRIP #288,UPI,EXPENSE,354.0,Transport,False,False,False,Regular expense
+TXN0175,2026-06-18,2026-06,METRO CARD RECHARGE #763,UPI,EXPENSE,315.0,Transport,False,False,False,Regular expense
+TXN0174,2026-06-19,2026-06,AIRTEL PREPAID RECHARGE #923,UPI,EXPENSE,637.0,Rent & Utilities,False,False,False,Regular expense
+TXN0184,2026-06-19,2026-06,MISC CASH COUNTER 19,Cash,EXPENSE,275.0,Uncategorised,True,False,False,Test case: uncategorised merchant
+TXN0169,2026-06-20,2026-06,AMAZON INDIA ORDER #881,Credit Card,EXPENSE,602.0,Shopping & Personal,False,False,False,Regular expense
+TXN0152,2026-06-21,2026-06,NOTION PLUS STUDENT #602,Credit Card,EXPENSE,341.0,Subscriptions & Education,False,False,False,Regular expense
+TXN0170,2026-06-22,2026-06,CAMPUS CANTEEN #260,Cash,EXPENSE,80.0,Food & Dining,False,False,False,Regular expense
+TXN0157,2026-06-25,2026-06,DOMINOS PIZZA #289,Credit Card,EXPENSE,703.0,Food & Dining,False,False,False,Regular expense
+TXN0167,2026-06-26,2026-06,BOOKMYSHOW TICKETS #894,UPI,EXPENSE,551.0,Shopping & Personal,False,False,False,Regular expense
+TXN0180,2026-06-30,2026-06,OLA CAB MONTH END,UPI,EXPENSE,750.0,Transport,False,True,False,Test case: month-end boundary date
+TXN0199,2026-06-30,2026-06,UBER AIRPORT DROP,Cash,EXPENSE,740.0,Transport,False,True,False,DQ issue: DD/MM/YYYY month-end date and trailing space

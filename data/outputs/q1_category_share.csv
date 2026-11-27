@@ -1,0 +1,8 @@
+category_name,is_essential,txn_count,net_spend_inr,share_of_total_pct
+Rent & Utilities,Y,25,61001.0,42.31
+Shopping & Personal,N,34,20713.0,14.37
+Food & Dining,N,54,19873.0,13.78
+Groceries,Y,27,18921.0,13.12
+Subscriptions & Education,N,26,12765.0,8.85
+Transport,Y,23,9088.0,6.3
+Uncategorised,N,4,1815.0,1.26
