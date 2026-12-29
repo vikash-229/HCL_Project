@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/HCL_Project/',
     plugins: [
       react(),
       tailwindcss(),
