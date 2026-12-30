@@ -13,7 +13,6 @@ import pandas as pd
 BASE_DIR = Path(__file__).resolve().parent.parent
 RAW_DIR = BASE_DIR / "data" / "raw"
 CLEAN_DIR = BASE_DIR / "data" / "clean"
-
 CATEGORY_RULES: List[Tuple[str, Tuple[str, ...]]] = [
     ("Groceries", ("INSTAMART", "DMART", "BIGBASKET", "ZEPTO", "RELIANCE SMART", "BLINKIT")),
     ("Rent & Utilities", ("HOSTEL", "RENT", "AIRTEL", "BESCOM", "ELECTRICITY", "WIFI", "FIBER")),
