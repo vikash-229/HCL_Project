@@ -7,7 +7,7 @@ writes cleaned & quarantined outputs to data/clean/, and saves data/clean/data_q
 from __future__ import annotations
 
 from pathlib import Path
-from typing import Dict, List, tuple
+from typing import Dict, List, Tuple
 import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent.parent
