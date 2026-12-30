@@ -1,7 +1,6 @@
 """
 Synthetic Dataset Generator for Personal Expense Tracker and Budget Dashboard
 Domain: Banking and Finance (College Student / Young Professional in INR)
-
 Generates deterministic CSV files into data/raw/ using a fixed random seed (42),
 including intentional data-quality anomalies and rubric test cases:
   - Duplicates
