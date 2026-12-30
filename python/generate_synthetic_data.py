@@ -21,7 +21,6 @@ from typing import Dict, List
 SEED = 42
 BASE_DIR = Path(__file__).resolve().parent.parent
 RAW_DIR = BASE_DIR / "data" / "raw"
-
 CATEGORIES = [
     {"category_id": 1, "category_name": "Rent & Utilities", "is_essential": "Y"},
     {"category_id": 2, "category_name": "Food & Dining", "is_essential": "N"},
