@@ -136,7 +136,6 @@ def write_monthly_budgets(path: Path) -> int:
         writer.writerows(rows)
     return len(rows)
 
-
 def generate_raw_expenses(path: Path) -> Dict[str, int]:
     rng = random.Random(SEED)
     rows: List[Dict[str, str]] = []
