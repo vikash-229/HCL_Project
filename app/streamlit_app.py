@@ -22,9 +22,15 @@ st.set_page_config(
 
 
 @st.cache_data
-def load_cleaned_data() -> tuple[pd.DataFrame, pd.DataFrame]:
-    expenses = pd.read_csv(CLEAN_EXPENSES_PATH)
-    budgets = pd.read_csv(CLEAN_BUDGETS_PATH)
+def load_cleaned_data(
+    expenses_path: str,
+    budgets_path: str,
+    expenses_mtime_ns: int,
+    budgets_mtime_ns: int,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Load cleaned CSVs; file modification times are part of the cache key."""
+    expenses = pd.read_csv(expenses_path)
+    budgets = pd.read_csv(budgets_path)
     return expenses, budgets
 
 
@@ -57,7 +63,12 @@ def main() -> None:
         )
         st.stop()
 
-    expenses_df, budgets_df = load_cleaned_data()
+    expenses_df, budgets_df = load_cleaned_data(
+        str(CLEAN_EXPENSES_PATH),
+        str(CLEAN_BUDGETS_PATH),
+        CLEAN_EXPENSES_PATH.stat().st_mtime_ns,
+        CLEAN_BUDGETS_PATH.stat().st_mtime_ns,
+    )
 
     # -------------------------------------------------------------------------
     # Sidebar Filters

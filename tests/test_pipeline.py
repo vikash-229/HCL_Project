@@ -14,8 +14,10 @@ Prints PASS/FAIL per test case and saves reports/test_results.csv.
 from __future__ import annotations
 
 import csv
+import os
 import sqlite3
 import sys
+import tempfile
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -213,6 +215,45 @@ def test_row_conservation() -> Tuple[bool, str]:
     return passed, detail
 
 
+def test_dashboard_reloads_regenerated_csvs() -> Tuple[bool, str]:
+    if str(BASE_DIR) not in sys.path:
+        sys.path.insert(0, str(BASE_DIR))
+    from app.streamlit_app import load_cleaned_data
+
+    with tempfile.TemporaryDirectory() as temp_dir:
+        expenses_path = Path(temp_dir) / "expenses.csv"
+        budgets_path = Path(temp_dir) / "budgets.csv"
+        expenses_path.write_text("value\nbefore\n", encoding="utf-8")
+        budgets_path.write_text("value\nbudget\n", encoding="utf-8")
+
+        expenses_mtime_ns = expenses_path.stat().st_mtime_ns
+        budgets_mtime_ns = budgets_path.stat().st_mtime_ns
+        first_expenses, _ = load_cleaned_data(
+            str(expenses_path), str(budgets_path), expenses_mtime_ns, budgets_mtime_ns
+        )
+
+        updated_mtime_ns = expenses_mtime_ns + 1_000_000_000
+        expenses_path.write_text("value\nafter\n", encoding="utf-8")
+        os.utime(expenses_path, ns=(updated_mtime_ns, updated_mtime_ns))
+        second_expenses, _ = load_cleaned_data(
+            str(expenses_path),
+            str(budgets_path),
+            expenses_path.stat().st_mtime_ns,
+            budgets_mtime_ns,
+        )
+
+    passed = (
+        first_expenses.loc[0, "value"] == "before"
+        and second_expenses.loc[0, "value"] == "after"
+    )
+    detail = (
+        "Dashboard cache reflects regenerated CSV contents"
+        if passed
+        else "Dashboard returned stale CSV contents"
+    )
+    return passed, detail
+
+
 def main() -> int:
     required_paths = [
         RAW_DIR / "raw_expenses.csv",
@@ -240,6 +281,7 @@ def main() -> int:
             ("python_total_equals_sql_total", test_python_total_equals_sql_total),
             ("fact_dimension_referential_integrity", test_fact_dimension_integrity),
             ("row_conservation_no_silent_drops", test_row_conservation),
+            ("dashboard_reloads_regenerated_csvs", test_dashboard_reloads_regenerated_csvs),
         ]
         for name, fn in checks:
             try:

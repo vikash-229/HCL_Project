@@ -41,13 +41,14 @@ The budget variance column is net spend less budget cap; the Python-to-SQL recon
 
 ## 3. Validation results
 
-All six tests in `reports/test_results.csv` passed:
+All seven tests in `reports/test_results.csv` passed:
 
 - No duplicate transaction, budget, or category keys in the clean/reference tables.
 - No missing required fields and no invalid dates, amount signs, or budget thresholds.
 - Python and SQLite net totals match: **₹1,44,176.00**, with zero monthly mismatches.
 - No orphaned date, category, payment-mode, or budget-category references.
 - Row conservation holds: **204 raw = 193 clean + 11 quarantined**.
+- The Streamlit dashboard reloads cleaned CSV contents when the files are regenerated.
 
 ## 4. Budget alerts
 
