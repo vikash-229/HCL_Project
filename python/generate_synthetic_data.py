@@ -11,7 +11,6 @@ including intentional data-quality anomalies and rubric test cases:
   - Rubric test cases: uncategorised expenses, refund entries, month-end boundary dates
 """
 from __future__ import annotations
-
 import csv
 import random
 from datetime import date, timedelta
