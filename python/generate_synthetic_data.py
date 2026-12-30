@@ -10,7 +10,6 @@ including intentional data-quality anomalies and rubric test cases:
   - Inconsistent text (casing, whitespace, date formats)
   - Rubric test cases: uncategorised expenses, refund entries, month-end boundary dates
 """
-
 from __future__ import annotations
 
 import csv
