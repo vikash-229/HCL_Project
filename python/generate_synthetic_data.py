@@ -94,7 +94,6 @@ MONTH_BOUNDS = [
     ("2026-06", date(2026, 6, 1), date(2026, 6, 30)),
 ]
 
-
 def write_categories(path: Path) -> int:
     with path.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=["category_id", "category_name", "is_essential"])
