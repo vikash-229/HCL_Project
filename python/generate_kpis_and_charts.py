@@ -3,7 +3,7 @@ KPI Computation & Visualization Script
 Reads cleaned data from data/clean/, computes Banking & Finance KPIs,
 saves reports/kpis.json, and generates 4 PNG charts in reports/charts/.
 
-ASSUMPTIONS:
+aSSUMPTIONS:
 1. clean_expenses.csv has already been processed by clean_data_pipeline.py:
    - REFUND rows carry negative amount_inr values, while EXPENSE rows are positive.
    - Net Spend = SUM(amount_inr) = Gross Outflow - Total Refunds.
