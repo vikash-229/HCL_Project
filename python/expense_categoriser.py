@@ -3,7 +3,7 @@ Personal Expense Tracker and Budget Dashboard
 Python Data Cleaning, Expense Categorisation & Monthly Reconciliation Script
 
 Author: B.Tech 2nd-Year Data Analytics Student
-Domain: Banking and Finance (inr)
+Domain: Banking and Finance (INR)
 """
 
 from __future__ import annotations
