@@ -44,7 +44,6 @@ CANONICAL_CATEGORY_MAP: Dict[str, str] = {
     "UNCATEGORISED": "Uncategorised",
 }
 
-
 def parse_mixed_date(val: object) -> pd.Timestamp:
     """Parse ISO and mixed date formats (DD/MM/YYYY, DD-Mon-YYYY, YYYY/MM/DD) safely."""
     if pd.isna(val):
